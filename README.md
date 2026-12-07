@@ -54,7 +54,7 @@
       장애인·전기차 구역 자격 정보가 아직 연결되지 않은 차량<br />
       → 위반으로 신고하지 않고 "후보"로 보류<br />
       → <b>정상 차량을 잘못 신고하지 않고, 정보가 채워지면 정상 판정</b><br /><br />
-      <sub><a href="https://github.com/jinmiri-dev/MIRI_SSAFY/tree/main/2학기_주차바로_AIoT">📄 프로젝트·영상·장표</a> · <a href="https://github.com/jinmiri-dev/MIRI_SSAFY/blob/main/2학기_주차바로_AIoT/내가_한_일.md">🔧 문제 해결 더 보기</a> · <a href="https://velog.io/@bara0121/series/%EC%98%81%EC%83%81-AI-%EC%8B%A4%EC%A0%84-%EB%85%B8%ED%8A%B8">✍️ 블로그</a></sub>
+      <sub><a href="https://github.com/jinmiri-dev/MIRI_SSAFY/tree/main/2학기_주차바로_AIoT">📄 프로젝트·영상·장표</a> · <a href="https://github.com/jinmiri-dev/MIRI_SSAFY/blob/main/2학기_주차바로_AIoT/내가_한_일.md">🔧 문제 해결 더 보기</a> · <a href="https://github.com/jinmiri-dev/MIRI_SSAFY/blob/main/2학기_주차바로_AIoT/Jira_작업_목록.md">🗂 Jira 44건</a> · <a href="https://velog.io/@bara0121/series/%EC%98%81%EC%83%81-AI-%EC%8B%A4%EC%A0%84-%EB%85%B8%ED%8A%B8">✍️ 블로그</a></sub>
     </td>
   </tr>
   <tr>
@@ -69,7 +69,7 @@
       숫자가 낀 문구 208곳이 일본어·중국어 화면에서 영어로 나옴<br />
       → 호출부 208곳 대신 번역을 찾는 함수 하나만 "숫자 뺀 모양"으로 수정<br />
       → <b>208곳 한 번에 해결, 번역 누락은 CI 검사로 재발 방지</b><br /><br />
-      <sub><a href="https://github.com/jinmiri-dev/MIRI_SSAFY/tree/main/2학기_가볼래_빅데이터_분산">📄 프로젝트·영상·장표</a> · <a href="https://github.com/jinmiri-dev/MIRI_SSAFY/blob/main/2학기_가볼래_빅데이터_분산/내가_한_일.md">🔧 문제 해결 더 보기</a> · <a href="https://play.google.com/store/apps/details?id=com.gabolle.app">Google Play</a> · <a href="https://apps.apple.com/kr/app/%EA%B0%80%EB%B3%BC%EB%9E%98-gabolle/id6811252919">App Store</a> · <a href="https://velog.io/@bara0121/series/%ED%8A%B9%ED%99%94-%EB%B6%80%EC%82%B0-%EC%97%AC%ED%96%89-%EC%B6%94%EC%B2%9C-%EC%95%B1">✍️ 블로그</a></sub>
+      <sub><a href="https://github.com/jinmiri-dev/MIRI_SSAFY/tree/main/2학기_가볼래_빅데이터_분산">📄 프로젝트·영상·장표</a> · <a href="https://github.com/jinmiri-dev/MIRI_SSAFY/blob/main/2학기_가볼래_빅데이터_분산/내가_한_일.md">🔧 문제 해결 더 보기</a> · <a href="https://github.com/jinmiri-dev/MIRI_SSAFY/blob/main/2학기_가볼래_빅데이터_분산/Jira_작업_목록.md">🗂 Jira 376건</a> · <a href="https://play.google.com/store/apps/details?id=com.gabolle.app">Google Play</a> · <a href="https://apps.apple.com/kr/app/%EA%B0%80%EB%B3%BC%EB%9E%98-gabolle/id6811252919">App Store</a> · <a href="https://velog.io/@bara0121/series/%ED%8A%B9%ED%99%94-%EB%B6%80%EC%82%B0-%EC%97%AC%ED%96%89-%EC%B6%94%EC%B2%9C-%EC%95%B1">✍️ 블로그</a></sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/cookingtable.svg" width="100%" alt="쿠킹테이블" />
@@ -83,9 +83,20 @@
       12MB 영상 업로드가 서버 문 앞(Nginx)에서 413으로 막힘<br />
       → API 전체 한도를 올리지 않고 업로드 경로만 34MB로 따로 열기<br />
       → <b>업로드는 통과, 다른 API는 10MB 그대로 보호</b><br /><br />
-      <sub><a href="https://github.com/jinmiri-dev/MIRI_SSAFY/tree/main/2학기_쿠킹테이블__기업연계">📄 프로젝트·영상·장표</a> · <a href="https://github.com/jinmiri-dev/MIRI_SSAFY/blob/main/2학기_쿠킹테이블__기업연계/내가_한_일.md">🔧 문제 해결 더 보기</a> · <a href="https://velog.io/@bara0121/series/%EC%9E%90%EC%9C%A8-%EC%9A%94%EB%A6%AC-%EC%98%81%EC%83%81-%EB%A0%88%EC%8B%9C%ED%94%BC-%EC%84%9C%EB%B9%84%EC%8A%A4">✍️ 블로그</a></sub>
+      <sub><a href="https://github.com/jinmiri-dev/MIRI_SSAFY/tree/main/2학기_쿠킹테이블__기업연계">📄 프로젝트·영상·장표</a> · <a href="https://github.com/jinmiri-dev/MIRI_SSAFY/blob/main/2학기_쿠킹테이블__기업연계/내가_한_일.md">🔧 문제 해결 더 보기</a> · <a href="https://github.com/jinmiri-dev/MIRI_SSAFY/blob/main/2학기_쿠킹테이블__기업연계/Jira_작업_목록.md">🗂 Jira 83건</a> · <a href="https://velog.io/@bara0121/series/%EC%9E%90%EC%9C%A8-%EC%9A%94%EB%A6%AC-%EC%98%81%EC%83%81-%EB%A0%88%EC%8B%9C%ED%94%BC-%EC%84%9C%EB%B9%84%EC%8A%A4">✍️ 블로그</a></sub>
     </td>
   </tr>
+</table>
+
+## 🧪 미니 프로젝트
+
+SSAFY 프로젝트와 별개로 개인적으로 만들어 배포한 작은 서비스예요. 셋 다 가입 없이 브라우저에서 바로 열려요.
+
+<table>
+  <tr><th width="150">이름</th><th>무엇인지</th><th width="250">만든 방식</th><th width="100">링크</th></tr>
+  <tr><td><b>⌨️ 자막핑</b></td><td>유튜브 영상을 한 줄 듣고 한 줄 따라 치며 외국어를 익히는 사이트 · 49개 언어</td><td><sub>React · TypeScript · Vite<br />Cloudflare Workers · GitHub Pages</sub></td><td><a href="https://jinmiri-dev.github.io/jamakping/">🔗 열기</a><br /><a href="https://github.com/jinmiri-dev/jamakping">💻 코드</a></td></tr>
+  <tr><td><b>🗓 무료달력</b></td><td>은행·우체국·공공기관이 무료로 나눠 주는 새해 달력 소식을 한 달력에 모으는 사이트 · 두 시간마다 자동 수집</td><td><sub>JavaScript · GitHub Actions<br />GitHub Pages</sub></td><td><a href="https://jinmiri-dev.github.io/free-calendar/">🔗 열기</a><br /><a href="https://github.com/jinmiri-dev/free-calendar">💻 코드</a></td></tr>
+  <tr><td><b>🏫 교실 롤링페이퍼</b></td><td>링크 하나로 반 친구들이 3D 교실에 모여 칠판에 한마디씩 남기는 롤링페이퍼 · 한 교실 40명</td><td><sub>Three.js · WebSocket<br />Cloudflare Workers(Durable Objects)</sub></td><td><a href="https://gyosil.jinmiri-dev.workers.dev">🔗 열기</a><br /><a href="https://github.com/jinmiri-dev/classroom-rolling-paper">💻 코드</a></td></tr>
 </table>
 
 ## 🧭 해 본 일과 기술
