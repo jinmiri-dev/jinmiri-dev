@@ -38,7 +38,7 @@
 
 <table>
   <tr>
-    <td width="470">
+    <td width="510">
       AI 영화 추천 웹 서비스 · 2인 팀 · 5일 (2026.06)<br /><br />
       <img src="https://img.shields.io/badge/Team_Lead-B8892E?style=for-the-badge" alt="Team Lead" height="22" /> <img src="https://img.shields.io/badge/Frontend-4A6A9C?style=for-the-badge" alt="Frontend" height="22" /> <img src="https://img.shields.io/badge/Backend-4E8060?style=for-the-badge" alt="Backend" height="22" /><br /><br />
       <b>맡은 일</b>&nbsp; 팀을 이끌며 기능 범위·일정 결정, Vue 화면과 Django API 개발, 발표 뒤 직접 무료 배포<br /><br />
@@ -58,7 +58,7 @@
 
 <table>
   <tr>
-    <td width="470">
+    <td width="510">
       AIoT 주차 관리 서비스 · 7인 팀 · 6주 (2026.07 ~ 08)<br /><br />
       <img src="https://img.shields.io/badge/AI-74679E?style=for-the-badge" alt="AI" height="22" /><br /><br />
       <b>맡은 일</b>&nbsp; 천장 카메라 차량 추적, 이중주차·전기차 등 위반 판정 규칙, 백엔드 연동<br /><br />
@@ -78,7 +78,7 @@
 
 <table>
   <tr>
-    <td width="470">
+    <td width="510">
       부산 초개인화 여행 추천 앱 · 6인 팀 · 7주 (2026.08 ~ 09) · 앱 스토어 출시<br /><br />
       <img src="https://img.shields.io/badge/Frontend-4A6A9C?style=for-the-badge" alt="Frontend" height="22" /> <img src="https://img.shields.io/badge/Backend-4E8060?style=for-the-badge" alt="Backend" height="22" /><br /><br />
       <b>맡은 일</b>&nbsp; React Native(Expo) 한 코드로 앱·웹 화면, 5개 언어, 스토어 출시, 화면용 API 일부<br /><br />
@@ -98,7 +98,7 @@
 
 <table>
   <tr>
-    <td width="470">
+    <td width="510">
       요리 영상 레시피 AI 서비스 · 조리 로봇 기업연계 · 6인 팀 · 6주 (2026.10 ~ 11)<br /><br />
       <img src="https://img.shields.io/badge/Infra-B5754A?style=for-the-badge" alt="Infra" height="22" /> <img src="https://img.shields.io/badge/Backend-4E8060?style=for-the-badge" alt="Backend" height="22" /> <img src="https://img.shields.io/badge/Frontend-4A6A9C?style=for-the-badge" alt="Frontend" height="22" /><br /><br />
       <b>맡은 일</b>&nbsp; 팀 서버 Nginx·HTTPS, 카카오·네이버·구글 로그인 서비스, 보안 점검, 암호화 백업, 앱 화면<br /><br />
