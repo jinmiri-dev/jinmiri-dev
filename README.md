@@ -108,17 +108,6 @@
   </tr>
 </table>
 
-## 미니 프로젝트
-
-SSAFY 프로젝트와 별개로 개인적으로 만들어 배포한 작은 서비스예요. 셋 다 가입 없이 브라우저에서 바로 열려요.
-
-<table>
-  <tr><th width="130">이름</th><th>무엇인지</th><th width="230">만든 방식</th><th width="80">링크</th></tr>
-  <tr><td><b>자막핑</b></td><td>유튜브 영상을 한 줄 듣고 한 줄 따라 치며 외국어를 익히는 사이트 · 49개 언어</td><td>React · TypeScript · Vite<br />Cloudflare Workers · GitHub Pages</td><td><a href="https://jinmiri-dev.github.io/jamakping/">열기</a><br /><a href="https://github.com/jinmiri-dev/jamakping">코드</a></td></tr>
-  <tr><td><b>무료달력</b></td><td>은행·우체국·공공기관이 무료로 나눠 주는 새해 달력 소식을 한 달력에 모으는 사이트 · 두 시간마다 자동 수집</td><td>JavaScript · GitHub Actions<br />GitHub Pages</td><td><a href="https://jinmiri-dev.github.io/free-calendar/">열기</a><br /><a href="https://github.com/jinmiri-dev/free-calendar">코드</a></td></tr>
-  <tr><td><b>교실 롤링페이퍼</b></td><td>링크 하나로 반 친구들이 3D 교실에 모여 칠판에 한마디씩 남기는 롤링페이퍼 · 한 교실 40명</td><td>Three.js · WebSocket<br />Cloudflare Workers(Durable Objects)</td><td><a href="https://gyosil.jinmiri-dev.workers.dev">열기</a><br /><a href="https://github.com/jinmiri-dev/classroom-rolling-paper">코드</a></td></tr>
-</table>
-
 ## 해 본 일과 기술
 
 <table>
@@ -160,3 +149,14 @@ SSAFY 프로젝트와 별개로 개인적으로 만들어 배포한 작은 서�
 </table>
 
 상장 이미지를 누르면 원본 크기로 볼 수 있어요.
+
+## 미니 프로젝트
+
+SSAFY 프로젝트와 별개로 개인적으로 만들어 배포한 작은 서비스예요. 셋 다 가입 없이 브라우저에서 바로 열려요.
+
+<table>
+  <tr><th width="130">이름</th><th>무엇인지</th><th width="230">만든 방식</th><th width="80">링크</th></tr>
+  <tr><td><b>자막핑</b></td><td>유튜브 영상을 한 줄 듣고 한 줄 따라 치며 외국어를 익히는 사이트 · 49개 언어</td><td>React · TypeScript · Vite<br />Cloudflare Workers · GitHub Pages</td><td><a href="https://jinmiri-dev.github.io/jamakping/">열기</a><br /><a href="https://github.com/jinmiri-dev/jamakping">코드</a></td></tr>
+  <tr><td><b>무료달력</b></td><td>은행·우체국·공공기관이 무료로 나눠 주는 새해 달력 소식을 한 달력에 모으는 사이트 · 두 시간마다 자동 수집</td><td>JavaScript · GitHub Actions<br />GitHub Pages</td><td><a href="https://jinmiri-dev.github.io/free-calendar/">열기</a><br /><a href="https://github.com/jinmiri-dev/free-calendar">코드</a></td></tr>
+  <tr><td><b>교실 롤링페이퍼</b></td><td>링크 하나로 반 친구들이 3D 교실에 모여 칠판에 한마디씩 남기는 롤링페이퍼 · 한 교실 40명</td><td>Three.js · WebSocket<br />Cloudflare Workers(Durable Objects)</td><td><a href="https://gyosil.jinmiri-dev.workers.dev">열기</a><br /><a href="https://github.com/jinmiri-dev/classroom-rolling-paper">코드</a></td></tr>
+</table>
