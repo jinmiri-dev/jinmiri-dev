@@ -174,7 +174,7 @@ SSAFY 프로젝트와 별개로 개인적으로 만들어 배포한 작은 서�
 
 <p>
   <b>무료달력</b> &nbsp; <a href="https://jinmiri-dev.github.io/free-calendar/"><img src="https://img.shields.io/badge/열기-B8892E?style=flat-square" alt="열기" height="28" /></a> <a href="https://github.com/jinmiri-dev/free-calendar"><img src="https://img.shields.io/badge/코드-30363D?style=flat-square" alt="코드" height="28" /></a><br />
-  은행·우체국·공공기관이 무료로 나눠 주는 새해 달력 소식을 한 달력에 모으는 사이트 · 두 시간마다 자동 수집<br />
+  은행·우체국·공공기관이 무료로 나눠 주는 새해 달력 소식을 한 달력에 모으는 사이트 · 뉴스·커뮤니티 글 자동 수집<br />
   만든 방식&nbsp; JavaScript · GitHub Actions · GitHub Pages
 </p>
 
