@@ -99,7 +99,7 @@
 <table>
   <tr>
     <td width="510">
-      요리 영상 레시피 AI 서비스 · 조리 로봇 기업연계 · 6인 팀 · 6주 (2026.10 ~ 11)<br /><br />
+      요리 영상 레시피 AI 서비스 · 조리 로봇 기업 로보터블 연계 · 6인 팀 · 6주 (2026.10 ~ 11)<br /><br />
       <img src="https://img.shields.io/badge/Infra-B5754A?style=for-the-badge" alt="Infra" height="22" /> <img src="https://img.shields.io/badge/Backend-4E8060?style=for-the-badge" alt="Backend" height="22" /> <img src="https://img.shields.io/badge/Frontend-4A6A9C?style=for-the-badge" alt="Frontend" height="22" /><br /><br />
       <b>맡은 일</b>&nbsp; 팀 서버 Nginx·HTTPS, 카카오·네이버·구글 로그인 서비스, 보안 점검, 암호화 백업, 앱 화면<br /><br />
       <b>문제</b>&nbsp; 12MB 영상 업로드가 서버 문 앞(Nginx)에서 413으로 막힘<br />
@@ -149,7 +149,7 @@
 - **관통 프로젝트 최우수상** · AI 영화 추천 서비스 Pick & Go · 팀장
 - **공통 프로젝트 우수상** · AIoT 주차 관리 서비스 주차바로 · AI 담당
 - **특화 프로젝트 우수상** · 부산 여행 추천 서비스 GABOLLE(가볼래) · 프론트엔드 담당
-- **자율 프로젝트(기업연계) 우수상** · 요리 영상 레시피 서비스 쿠킹테이블 · 인프라 담당
+- **자율 프로젝트(기업연계) 우수상** · 요리 영상 레시피 서비스 쿠킹테이블 (조리 로봇 기업 로보터블 연계) · 인프라 담당
 - **모두의 창업(2차) 로컬 분야 2라운드 진출** · 특화 프로젝트 가볼래를 창업 아이디어로 발전시켜 팀으로 참가 (2026.09 ~ 12) · 국립부경대학교 기술혁신경영연구소 박세훈 교수님 멘토링
 - **광주 캠퍼스 SSAFY MeetUp! 쇼미더아이디어 최우수상** · 상금 30만원 · 개발 언어 선택을 주제로 한 콩트 형식 발표 (5인 1팀)
 - **SSAFY 부울경 1반 CA** (Class Ambassador) · 자치회 활동
